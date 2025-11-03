@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soy Jairo El Gato</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">
+      <img src="./assets/Imgs/Jairo.png" alt="Logo Jairo El Gato">
+    </div>
+    <nav class="menu">
+      <a href="#inicio">Inicio</a>
+      <a href="#galeria">Galería</a>
+      <a href="#sale">Sale</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="filtros">
+      <div class="filcont">
+        <label id="ordenar-por" for="sortSelect">Ordenar por:</label>
+        <select id="sortSelect">
+          <option value="price_asc">Precio: menor a mayor</option>
+          <option value="price_desc">Precio: mayor a menor</option>
+          <option value="name_asc">Nombre: A → Z</option>
+          <option value="name_desc">Nombre: Z → A</option>
+        </select>
+      </div>
+    </div>
+
+    <section id="galeria" class="galeria">
+      <div class="product">
+        <img src="./assets/Imgs/1.png" alt="Jairo 1">
+        <h3>Jairo City</h3>
+        <p>Tela 50x80cm.</p>
+        <button>Comprar</button>
+      </div>
+
+      <div class="product">
+        <img src="./assets/Imgs/2.png" alt="Jairo 2">
+        <h3>Jairo WC</h3>
+        <p>Tela 50x80cm.</p>
+        <button>Comprar</button>
+      </div>
+
+      <div class="product">
+        <img src="./assets/Imgs/3.png" alt="Jairo 3">
+        <h3>Jairo Foto</h3>
+        <p>Tela 50x80cm.</p>
+        <button>Comprar</button>
+      </div>
+
+      <div class="product">
+        <img src="./assets/Imgs/4.png" alt="Jairo 4">
+        <h3>Jairo Abeja</h3>
+        <p>Tela 50x80cm.</p>
+        <button>Comprar</button>
+      </div>
+
+      <div class="product">
+        <img src="./assets/Imgs/5.png" alt="Jairo 5">
+        <h3>Jairo Taza</h3>
+        <p>Tela 50x80cm.</p>
+        <button>Comprar</button>
+      </div>
+
+      <div class="product">
+        <img src="./assets/Imgs/6.png" alt="Jairo 6">
+        <h3>Jairo Lluvia</h3>
+        <p>Tela 50x80cm.</p>
+        <button>Comprar</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="redes">
+      <a href="https://www.instagram.com/soyjairoelgato" target="_blank" class="icono instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://www.facebook.com" target="_blank" class="icono facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
